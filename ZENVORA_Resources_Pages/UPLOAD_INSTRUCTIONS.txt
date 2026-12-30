@@ -1,0 +1,5 @@
+ZENVORA Resources upload
+1. Upload ZENVORA_index_with_resources.html to your GitHub repository root and rename it index.html (replace the existing index.html).
+2. Upload the entire resources folder to the same repository root. Keep the three HTML files inside resources/.
+3. Keep your existing styles.css and assets folder in the repository root.
+4. Commit the changes. Then open the live website and click Resources.
